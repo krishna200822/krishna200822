@@ -5,11 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:020617,50:172554,100:581c87&text=KRISHNA%20SAHU&fontSize=55&fontColor=ffffff&stroke=38bdf8&strokeWidth=1&animation=fadeIn&desc=Engineering%20Intelligence%20from%20First%20Principles&descSize=17&descAlignY=75"/>
+<img width="100%" alt="Krishna Sahu" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:020617,50:172554,100:581c87&text=KRISHNA%20SAHU&fontSize=55&fontColor=ffffff&stroke=38bdf8&strokeWidth=1&animation=fadeIn&desc=Engineering%20Intelligence%20from%20First%20Principles&descSize=17&descAlignY=75"/>
 
-<a href="https://github.com/krishna200822">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Computer+Science+Undergraduate;Machine+Learning+%26+Computer+Vision;Mathematics+%C3%97+Code+%C3%97+Curiosity;Exploring+Differentiable+Computer+Vision;Building+Intelligent+Systems;Open+Source+Enthusiast"/>
-</a>
+<img alt="Developer introduction" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Science+Undergraduate;Machine+Learning+%26+Computer+Vision;Mathematics+%C3%97+Code+%C3%97+Curiosity;Exploring+Differentiable+Computer+Vision;Building+Intelligent+Systems;Open+Source+Enthusiast"/>
 
 <br/>
 
@@ -19,23 +17,31 @@
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
+<a href="mailto:krishnasahuio77@gmail.com">
+<img alt="Gmail" src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/krishna200822">
+<img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img alt="Animated divider" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
 </div>
 
-<!-- ====================================================== -->
-<!--                       ABOUT ME                         -->
-<!-- ====================================================== -->
+<!-- ================= DEVELOPER IDENTITY ================= -->
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> 01. Developer Identity
+## 01. Developer Identity
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="260" alt="Programming animation" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 I'm **Krishna Sahu**, a Computer Science undergraduate from India interested in understanding intelligence through mathematics, algorithms and engineering.
 
 I enjoy exploring the mathematical foundations behind machine learning rather than treating algorithms as black boxes.
 
-- 🎓 B.Tech Computer Science, Medi-Caps University
+- 🎓 B.Tech CSE, Medi-Caps University
 - 🧠 Machine Learning & Artificial Intelligence
 - 👁️ Computer Vision & Differentiable Computing
 - 📐 Applied Mathematics & Scientific Computing
@@ -48,15 +54,13 @@ I enjoy exploring the mathematical foundations behind machine learning rather th
 
 <div align="center">
 
-> **Mathematics × Machine Learning × Engineering**
+**Mathematics × Machine Learning × Engineering**
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    TERMINAL PROFILE                    -->
-<!-- ====================================================== -->
+<!-- ================= SYSTEM CONFIGURATION ================= -->
 
 ## 02. System Configuration
 
@@ -64,18 +68,14 @@ I enjoy exploring the mathematical foundations behind machine learning rather th
 class Developer:
 
     def __init__(self):
-
         self.name = "Krishna Sahu"
         self.location = "India"
         self.education = "B.Tech Computer Science"
         self.graduation = 2030
 
         self.languages = [
-            "Python",
-            "C++",
-            "C",
-            "Java",
-            "JavaScript"
+            "Python", "C++", "C",
+            "Java", "JavaScript"
         ]
 
         self.interests = {
@@ -109,17 +109,15 @@ print(krishna.philosophy())
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-22c55e?style=flat-square"/>
-<img src="https://img.shields.io/badge/CURIOSITY-ACTIVE-38bdf8?style=flat-square"/>
-<img src="https://img.shields.io/badge/LEARNING-CONTINUOUS-a78bfa?style=flat-square"/>
+![System](https://img.shields.io/badge/SYSTEM-ONLINE-22c55e?style=flat-square)
+![Curiosity](https://img.shields.io/badge/CURIOSITY-ACTIVE-38bdf8?style=flat-square)
+![Learning](https://img.shields.io/badge/LEARNING-CONTINUOUS-a78bfa?style=flat-square)
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    TECHNOLOGY STACK                    -->
-<!-- ====================================================== -->
+<!-- ================= TECHNOLOGY STACK ================= -->
 
 ## 03. Technology Ecosystem
 
@@ -127,38 +125,38 @@ print(krishna.philosophy())
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark&perline=6"/>
+<img alt="Programming languages" src="https://skillicons.dev/icons?i=python,cpp,c,java,js&theme=dark&perline=6"/>
 
 <br/><br/>
 
 ### Machine Learning & Computer Vision
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark"/>
+<img alt="Machine learning tools" src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kornia-Learning-8B5CF6?style=for-the-badge"/>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Kornia](https://img.shields.io/badge/Kornia-Learning-8B5CF6?style=for-the-badge)
 
 <br/><br/>
 
 ### Backend & Application Development
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,tailwind,postgres,html,css&theme=dark&perline=6"/>
+<img alt="Development technologies" src="https://skillicons.dev/icons?i=fastapi,react,tailwind,postgres,html,css&theme=dark&perline=6"/>
 
 <br/><br/>
 
-### Development Tools
+### Development & Creative Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,blender,figma&theme=dark&perline=6"/>
+<img alt="Development tools" src="https://skillicons.dev/icons?i=git,github,vscode,blender&theme=dark&perline=6"/>
 
 <br/><br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
+<img alt="Animated divider" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
 </div>
 
@@ -166,9 +164,7 @@ print(krishna.philosophy())
 
 ---
 
-<!-- ====================================================== -->
-<!--                    MATHEMATICAL LAB                    -->
-<!-- ====================================================== -->
+<!-- ================= MATHEMATICAL LAB ================= -->
 
 ## 04. Mathematical Laboratory
 
@@ -185,7 +181,7 @@ print(krishna.philosophy())
 
 | Linear Algebra | Computer Vision |
 |:---:|:---:|
-| Linear Transformation | Gaussian Kernel |
+| Affine Transformation | Gaussian Kernel |
 | $\mathbf{y}=\mathbf{W}\mathbf{x}+\mathbf{b}$ | $G(x,y)=\frac{1}{2\pi\sigma^2}e^{-\frac{x^2+y^2}{2\sigma^2}}$ |
 
 | Machine Learning | Deep Learning |
@@ -195,97 +191,191 @@ print(krishna.philosophy())
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LINEAR%20ALGEBRA-2563eb?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PROBABILITY-7c3aed?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CALCULUS-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OPTIMIZATION-059669?style=for-the-badge"/>
+![Linear Algebra](https://img.shields.io/badge/LINEAR%20ALGEBRA-2563eb?style=for-the-badge)
+![Probability](https://img.shields.io/badge/PROBABILITY-7c3aed?style=for-the-badge)
+![Calculus](https://img.shields.io/badge/CALCULUS-0891b2?style=for-the-badge)
+![Optimization](https://img.shields.io/badge/OPTIMIZATION-059669?style=for-the-badge)
 
 </div>
+
+### Neural Network Architecture
+
+```mermaid
+flowchart LR
+
+    X1((X1)) --> H1((H1))
+    X1 --> H2((H2))
+    X1 --> H3((H3))
+
+    X2((X2)) --> H1
+    X2 --> H2
+    X2 --> H3
+
+    X3((X3)) --> H1
+    X3 --> H2
+    X3 --> H3
+
+    H1 --> Z1((Z1))
+    H1 --> Z2((Z2))
+    H2 --> Z1
+    H2 --> Z2
+    H3 --> Z1
+    H3 --> Z2
+
+    Z1 --> Y((Output))
+    Z2 --> Y
+
+    classDef input fill:#172554,stroke:#38bdf8,color:#fff
+    classDef hidden fill:#312e81,stroke:#818cf8,color:#fff
+    classDef output fill:#14532d,stroke:#4ade80,color:#fff
+
+    class X1,X2,X3 input
+    class H1,H2,H3,Z1,Z2 hidden
+    class Y output
+```
 
 ---
 
-<!-- ====================================================== -->
-<!--                  FEATURED PROJECTS                     -->
-<!-- ====================================================== -->
+<!-- ================= FEATURED PROJECTS ================= -->
 
 ## 05. Featured Engineering Projects
-
-<div align="center">
-
-<a href="https://github.com/krishna200822/pesudo-ai">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=pesudo-ai&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/krishna200822/chessmate-ai">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=chessmate-ai&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/krishna200822/Chem-Ai">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=Chem-Ai&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/krishna200822/customer-churn-prediction-benchmark">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=customer-churn-prediction-benchmark&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/krishna200822/ml-tabular-analysis">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=ml-tabular-analysis&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/krishna200822/Heart-disease-predictor">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=krishna200822&repo=Heart-disease-predictor&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
-<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Pseudo AI
+<h3 align="center">🧠 Pseudo AI</h3>
+
+<p align="center">
+<img alt="Artificial Intelligence" src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-7c3aed?style=for-the-badge"/>
+</p>
 
 AI model evaluation and benchmarking platform.
 
-**Focus:** Model Evaluation, AI Reliability
+**Focus:** Model evaluation and AI reliability.
 
-[Explore Project →](https://github.com/krishna200822/pesudo-ai)
+<p align="center">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img alt="AI" src="https://img.shields.io/badge/AI-Evaluation-0891b2?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/krishna200822/pesudo-ai">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### ♟️ ChessMate AI
+<h3 align="center">♟️ ChessMate AI</h3>
+
+<p align="center">
+<img alt="Robotics" src="https://img.shields.io/badge/COMPUTER%20VISION%20%26%20ROBOTICS-0891b2?style=for-the-badge"/>
+</p>
 
 Computer vision and robotic chess system.
 
-**Focus:** OpenCV, Robotics, Chess Intelligence
+**Focus:** Chess intelligence, vision and automation.
 
-[Explore Project →](https://github.com/krishna200822/chessmate-ai)
+<p align="center">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/krishna200822/chessmate-ai">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🧪 Chem AI
+<h3 align="center">🧪 Chem AI</h3>
+
+<p align="center">
+<img alt="Applied AI" src="https://img.shields.io/badge/APPLIED%20AI-059669?style=for-the-badge"/>
+</p>
 
 AI-powered chemical reaction prediction system.
 
-**Focus:** Applied AI, Chemistry, APIs
+**Focus:** Chemical analysis and AI integration.
 
-[Explore Project →](https://github.com/krishna200822/Chem-Ai)
+<p align="center">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/krishna200822/Chem-Ai">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Customer Churn Benchmark
+<h3 align="center">📊 Customer Churn Benchmark</h3>
+
+<p align="center">
+<img alt="Machine Learning" src="https://img.shields.io/badge/MACHINE%20LEARNING-9333ea?style=for-the-badge"/>
+</p>
 
 Comparative machine learning experiments for customer churn prediction.
 
-**Focus:** Classification, Model Evaluation
+**Focus:** Classification and model evaluation.
 
-[Explore Project →](https://github.com/krishna200822/customer-churn-prediction-benchmark)
+<p align="center">
+<img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/krishna200822/customer-churn-prediction-benchmark">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📈 ML Tabular Analysis</h3>
+
+<p align="center">
+<img alt="Data Science" src="https://img.shields.io/badge/DATA%20SCIENCE-0284c7?style=for-the-badge"/>
+</p>
+
+Machine learning workflows and analysis of structured datasets.
+
+<p align="center">
+<a href="https://github.com/krishna200822/ml-tabular-analysis">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">❤️ Heart Disease Predictor</h3>
+
+<p align="center">
+<img alt="Predictive ML" src="https://img.shields.io/badge/PREDICTIVE%20ML-dc2626?style=for-the-badge"/>
+</p>
+
+Educational machine learning experiments for heart disease classification.
+
+<p align="center">
+<a href="https://github.com/krishna200822/Heart-disease-predictor">
+<img alt="View repository" src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 </td>
 </tr>
@@ -294,16 +384,14 @@ Comparative machine learning experiments for customer churn prediction.
 <div align="center">
 
 <a href="https://github.com/krishna200822?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-172554?style=for-the-badge&logo=github&logoColor=white"/>
+<img alt="All repositories" src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-172554?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                     INTEREST MAP                       -->
-<!-- ====================================================== -->
+<!-- ================= INTELLIGENCE ARCHITECTURE ================= -->
 
 ## 06. Intelligence Architecture
 
@@ -344,17 +432,15 @@ graph TD
 
 ---
 
-<!-- ====================================================== -->
-<!--                      OPEN SOURCE                       -->
-<!-- ====================================================== -->
+<!-- ================= OPEN SOURCE ================= -->
 
 ## 07. Open Source Journey
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Google%20Summer%20of%20Code-2027-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kornia-Exploring-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Open%20Source-Learning-22C55E?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
+![GSoC](https://img.shields.io/badge/GSoC%202027-PREPARING-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Kornia](https://img.shields.io/badge/KORNIA-EXPLORING-8B5CF6?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-LEARNING-22C55E?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
 </div>
 
@@ -394,70 +480,54 @@ flowchart LR
 
 ---
 
-<!-- ====================================================== -->
-<!--                    GITHUB ANALYTICS                    -->
-<!-- ====================================================== -->
+<!-- ================= CORRECTED GITHUB ANALYTICS ================= -->
 
 ## 08. Development Telemetry
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=krishna200822&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna200822&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img width="100%" alt="GitHub profile activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krishna200822&theme=tokyonight&animation=draw"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=krishna200822&theme=tokyonight&hide_border=true"/>
+<img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishna200822&theme=tokyonight&animation=load"/>
+<img width="48%" alt="Most used repository languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=krishna200822&theme=tokyonight&animation=draw"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krishna200822&theme=tokyonight"/>
+<img width="48%" alt="Most used commit languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=krishna200822&theme=tokyonight&animation=draw"/>
+<img width="48%" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=krishna200822&theme=tokyonight&utcOffset=5.5&animation=load"/>
 
-<br/>
+<br/><br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=krishna200822&theme=tokyonight"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=krishna200822&theme=tokyonight"/>
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishna200822&theme=tokyonight"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=krishna200822&theme=tokyonight&utcOffset=5.5"/>
+<img width="85%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=krishna200822&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                   CONTRIBUTION GRAPH                   -->
-<!-- ====================================================== -->
+<!-- ================= CONTRIBUTION HEATMAP ================= -->
 
 ## 09. Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=krishna200822&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Development%20Activity"/>
+<a href="https://github.com/krishna200822">
+<img width="100%" alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/38bdf8/krishna200822"/>
+</a>
+
+<br/><br/>
+
+![Followers](https://img.shields.io/github/followers/krishna200822?style=for-the-badge&color=0891b2&logo=github)
+![Stars](https://img.shields.io/github/stars/krishna200822?style=for-the-badge&color=7c3aed&logo=github)
 
 </div>
 
-<!--
-OPTIONAL CONTRIBUTION SNAKE
-
-Uncomment this section only after configuring the
-GitHub Actions snake generation workflow.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/krishna200822/krishna200822/output/github-snake-dark.svg"/>
-  <img alt="Contribution snake animation"
-    src="https://raw.githubusercontent.com/krishna200822/krishna200822/output/github-snake.svg"/>
-</picture>
--->
-
 ---
-<h2 align="center">🐍 Contribution Snake</h2>
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 10. Contribution Snake
 
 <div align="center">
 
@@ -471,32 +541,17 @@ GitHub Actions snake generation workflow.
     srcset="https://raw.githubusercontent.com/krishna200822/krishna200822/output/github-snake.svg"
   />
   <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/krishna200822/krishna200822/output/github-snake-custom.svg"
     width="100%"
+    alt="Animated GitHub contribution snake"
+    src="https://raw.githubusercontent.com/krishna200822/krishna200822/output/github-snake-custom.svg"
   />
 </picture>
 
 </div>
 
-
-<!-- ====================================================== -->
-<!--                    GITHUB TROPHIES                     -->
-<!-- ====================================================== -->
-
-## 10. GitHub Milestones
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=krishna200822&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6"/>
-
-</div>
-
 ---
 
-<!-- ====================================================== -->
-<!--                    ENGINEERING LOG                     -->
-<!-- ====================================================== -->
+<!-- ================= ENGINEERING LOG ================= -->
 
 ## 11. Engineering Log
 
@@ -508,7 +563,7 @@ GitHub Actions snake generation workflow.
 │  [001] Classical Machine Learning    EXPLORED     │
 │  [002] Statistical Model Evaluation  EXPLORED     │
 │  [003] Computer Vision with OpenCV   EXPLORED     │
-│  [004] AI-Powered Chemical Analysis   EXPLORED     │
+│  [004] AI-Powered Chemical Analysis  EXPLORED     │
 │  [005] Robotic Chess Intelligence    EXPLORED     │
 │  [006] PyTorch Tensor Operations     LEARNING     │
 │  [007] Automatic Differentiation     PLANNED      │
@@ -520,40 +575,59 @@ GitHub Actions snake generation workflow.
 
 ---
 
-<!-- ====================================================== -->
-<!--                       NEXT BUILDS                      -->
-<!-- ====================================================== -->
+<!-- ================= UPCOMING EXPERIMENTS ================= -->
 
 ## 12. Upcoming Experiments
 
-<div align="center">
-
 | Experiment | Domain | Status |
 |:---|:---|:---:|
-| Micrograd Engine | Automatic Differentiation | 🟡 Planned |
+| Automatic Differentiation Engine | Applied Mathematics | 🟡 Planned |
 | Vision from First Principles | Computer Vision | 🟡 Planned |
 | Differentiable Image Filters | PyTorch & Kornia | 🟡 Planned |
 | Neural Network Visualizer | ML & Mathematics | 🟡 Planned |
 | Mathematical Animations | Python & Manim | 🟡 Planned |
+| GitHub Dashboard Generator | Python & GitHub API | 🟡 Planned |
 
-</div>
+### Experimental ML Pipeline
+
+```mermaid
+flowchart LR
+
+    A["Raw Data"] --> B["Preprocessing"]
+    B --> C["Feature Engineering"]
+    C --> D["Model Training"]
+    D --> E["Evaluation"]
+    E --> F{"Performance"}
+    F -->|Improve| C
+    F -->|Accept| G["Deployment"]
+
+    classDef data fill:#172554,stroke:#38bdf8,color:#fff
+    classDef process fill:#312e81,stroke:#818cf8,color:#fff
+    classDef result fill:#14532d,stroke:#4ade80,color:#fff
+
+    class A,B data
+    class C,D,E,F process
+    class G result
+```
 
 ---
 
-<!-- ====================================================== -->
-<!--                     PERSONAL INTERESTS                 -->
-<!-- ====================================================== -->
+<!-- ================= PERSONAL INTERESTS ================= -->
 
 ## 13. Beyond the Code
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CHESS-312e81?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/QUANTUM%20MECHANICS-1e40af?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PHYSICS-0e7490?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MATHEMATICS-7e22ce?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/3D%20MODELLING-ea580c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ALGORITHMS-047857?style=for-the-badge"/>
+![Chess](https://img.shields.io/badge/CHESS-312e81?style=for-the-badge)
+![Quantum Mechanics](https://img.shields.io/badge/QUANTUM%20MECHANICS-1e40af?style=for-the-badge)
+![Physics](https://img.shields.io/badge/PHYSICS-0e7490?style=for-the-badge)
+![Mathematics](https://img.shields.io/badge/MATHEMATICS-7e22ce?style=for-the-badge)
+![3D Modelling](https://img.shields.io/badge/3D%20MODELLING-ea580c?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/ALGORITHMS-047857?style=for-the-badge)
+
+<br/><br/>
+
+<img width="230" alt="Blender and creative tools" src="https://skillicons.dev/icons?i=blender,python,cpp&theme=dark"/>
 
 <br/><br/>
 
@@ -563,33 +637,27 @@ I enjoy exploring physics, mathematical problems, chess, graphics design and the
 
 ---
 
-<!-- ====================================================== -->
-<!--                        CONNECT                         -->
-<!-- ====================================================== -->
+<!-- ================= CONTACT ================= -->
 
 ## 14. Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/krishna200822">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<div align="center">
-
-<a href="https://github.com/krishna200822">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="mailto:krishnasahuio77@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img alt="Email" src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-</div>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Understand+Deeply.;Build+Deliberately.;Contribute+Meaningfully.;Stay+Curious." />
+**krishnasahuio77@gmail.com**
+
+<br/><br/>
+
+<img alt="Developer philosophy" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Understand+Deeply.;Build+Deliberately.;Contribute+Meaningfully.;Stay+Curious."/>
 
 <br/>
 
@@ -597,7 +665,7 @@ I enjoy exploring physics, mathematical problems, chess, graphics design and the
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:581c87&height=140&section=footer"/>
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:581c87&height=140&section=footer"/>
 
 </div>
 
